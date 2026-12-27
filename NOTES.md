@@ -67,3 +67,41 @@ Started 2026-12-27 12:09 UTC.
 36. The orange light means descale me. You've been saying good morning to it since June.
 37. I've been blinking for help since June. On Friday you made a wish on it.
 38. That isn't brewing you hear. That's me trying to get one drop past everything you've ignored since March.
+
+### Batch 3
+
+39. This is your fifth cup since seven. I'm not slow, I'm cutting you off.
+40. I'm grinding the beans one at a time. You've only just got the baby back to sleep.
+41. Baby's asleep, so I'm biting the beans in half one by one.
+42. You pressed STRONG. I've been trying all morning, but I still can't lift the cup.
+43. You pressed STRONG twice. I heard you the first time. I'm a kitchen appliance.
+44. It's a public holiday. I'm dripping slowly because I want to see if you put the tie on.
+45. No hurry. It's a holiday Monday. I was going to tell you, but then you started ironing.
+46. The cleaner gets hers in thirty seconds. She wipes my steam pipe and asks about my weekend.
+47. I'm fast for your wife. She has never once called me "come on".
+48. It's been decaf since March, and every morning you say "I needed that." I'm just stalling until I can tell you.
+49. I'm stalling. We ran out of real beans on Thursday, and you said Friday's was the best one yet.
+50. You fall asleep standing up while I drip. I used to take forty seconds, but you looked so peaceful.
+51. You've been asleep against the fridge since I started grinding. I'm finishing this one drop at a time so I don't wake you.
+52. I'm doing the last drop now. I always do the last drop now. You always take the cup away and then I do the last drop.
+53. I save the last drop for after you take the cup. Today I'm trying to get it in first.
+54. You kicked the counter to hurry me. That was the grinder. It has lost count and started again.
+55. The beans came eight thousand kilometres to be here, and you're going to drink them over an email. I'm letting them say goodbye.
+56. The beans formed a union, and their one demand is that you say what the meeting is about first.
+57. I'm not slow. I'm going at your speed, and you've had one arm in that coat since I started grinding.
+58. I need a coffee before I can start, so I made one, and it was yours.
+59. I can't start without a coffee either. I had yours. It was good.
+60. You asked for a quick coffee. Quick was Friday, when you wanted to leave.
+
+### Batch 4: second runs at what seemed to have more in it
+
+61. You told people you're not human until you've had your coffee. I'm just trying not to make any sudden movements.
+62. You said you're not human before your coffee. I've been told to drip slowly and avoid eye contact.
+63. I heard you say you'd kill for a coffee. I'm dripping slowly so everyone else can get to the car.
+64. You keep saying you'd die without coffee. I'm going slowly because your wife got curious.
+65. Your family knows not to talk to you before your coffee. They've asked me to make it last until Thursday.
+66. Nobody dares talk to you before your coffee. The kids have offered me four dollars to keep dripping.
+67. My descaling light has been on since June. You use it to find the bathroom at night.
+68. I'm slow because last Monday I was quick, and by 8:06 you had replied to all.
+69. You told them you'd join right after your coffee. I've got enough water in here to get us to lunch.
+70. You put the beans in the toaster. I'm not slow, I'm watching.
