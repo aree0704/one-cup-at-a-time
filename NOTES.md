@@ -181,3 +181,58 @@ Dropped: STRONG (42, 43) is a pun that needs the button; 44, 45 the holiday coul
 - P1 I can't start without a coffee either. I had yours.
 - P2 I can't do anything before my first coffee either, so I made one at 6:50. It was lovely. Yours is next.
 - P3 I need a coffee before I can make coffee. I looked into it, and the first one was yours.
+
+## The best eight in pairs
+
+- D: You told everyone not to talk to you until you've had your coffee. I'm dripping slowly by popular demand.
+- A: You said you're not human before your coffee, so I'm dripping slowly and making no sudden movements.
+- E: I'm not slow. I finished four minutes ago. You're still holding the cup.
+- F: You told the meeting you'd join right after your coffee. I can drip until noon. Just look annoyed.
+- B: You keep saying you'd die without coffee. I got curious.
+- G: Last Monday I was quick, and by 8:06 you had replied to all.
+- J: I'm stalling. It's been decaf since March, and every morning you say "I needed that."
+- H: Last Monday I was quick, and you found out the 7:40 train has no toilet.
+
+These are my own verdicts, by the judge's criteria in order; no reader has seen the lines.
+Winner and margin with the first named shown first / shown second.
+
+- D-A: D1 / A1. Level. A has the picture, D has the sting and the better last three words.
+- D-E: D2 / D1. E says it is not slow; D gives a reason for being slow, with the drip in it.
+- D-F: D2 / D2. F has three sentences, and wanting to skip a meeting is a smile.
+- D-B: D1 / B1. Level. B is half as long and lands harder, but never says it is slow.
+- D-G: D2 / D2. G is about e-mail; the machine is hardly there.
+- D-J: D2 / D1. J ends on a quotation, the surprise is in its middle.
+- D-H: D2 / D2. H needs a step supplied.
+- A-E: A2 / A1. A is the excuse itself.
+- A-F: A2 / A2. The picture beats the plan.
+- A-B: A1 / A1. A has slowness and drip, B only implies them.
+- A-G: A2 / A2. As D-G.
+- A-J: A2 / A2. J is a confession, the slowness is hung on.
+- A-H: A2 / A2. H is a toilet joke.
+- E-F: E1 / E1. E is shorter and catches the reader.
+- E-B: B1 / E1. Level.
+- E-G: E2 / E1. E is about coffee all the way.
+- E-J: E1 / J1. Level. J has the truer weakness.
+- E-H: E1 / E1.
+- F-B: B1 / B2. B is over before F has begun.
+- F-G: F1 / G1. Level.
+- F-J: J1 / J1. The placebo is a real surprise.
+- F-H: F1 / F1.
+- B-G: B2 / B1.
+- B-J: B1 / B1.
+- B-H: B2 / B2.
+- G-J: J2 / J1.
+- G-H: G1 / G1.
+- J-H: J2 / J1.
+
+Order: D, A, B, E, J, F, G, H.
+
+Reasons to reject the leader D: the first sentence is thirteen words with nothing funny in it, and the
+phrase in it is on mugs everywhere. For it: the phrase is known, so it is read at a glance; the turn is
+that the ban suits everybody, which the mug never says.
+
+Against the stand-ins for the field:
+
+- D against "The beans formed a union over the weekend ...": D2 / D2. The union is the subject everybody has; the tie is a good detail but a second joke.
+- D against "I'm not slow. I'm brewing at the speed you walked in.": D2 / D1. Shorter than D, same target, but the reply is expected.
+- D against "I can't start before I've had a coffee either ...": D2 / D2. A nod, and a stock excuse by criterion 5.
