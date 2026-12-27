@@ -105,3 +105,79 @@ Started 2026-12-27 12:09 UTC.
 68. I'm slow because last Monday I was quick, and by 8:06 you had replied to all.
 69. You told them you'd join right after your coffee. I've got enough water in here to get us to lunch.
 70. You put the beans in the toaster. I'm not slow, I'm watching.
+
+## Cut to 16
+
+Read as: what is going on in five words / what one sees / where the second surprise is / doubt.
+
+- A (61) machine is frozen with fear / a man in a dressing gown treated as a bear / "sudden movements" / "not human before coffee" is a worn phrase, though the turn is not. The only one where the reason IS slowness.
+- B (2) machine tests whether you die / it watching you / "I got curious" / says slow only by implication; a bit cold.
+- C (3) others need time to flee / office running to the cars / "head start" / well-known phrase taken literally, may be guessed at.
+- D (4, 66) family pays for the silence / children with four dollars / the bribe / clear.
+- E (14) you forgot the cup / coffee on the counter, cup in the hand / "still holding the cup" / denies being slow, which is an excuse all the same.
+- F (21, 69) machine keeps you from meeting / two of you hiding / "until noon" / smile or laugh?
+- G (10, 68) quick coffee, terrible e-mail / 8:04, 8:06 / "replied to all" / office humour, but the coffee did it.
+- H (11) quick coffee, no toilet / the train / "no toilet" / a step has to be supplied: coffee sends you.
+- I (17, 18) beans in the toaster / that / "told it good morning" / clear, plain.
+- J (48, 49) decaf, and you never noticed / you sighing "I needed that" / the placebo / decaf is a crowded subject.
+- K (25) it wants you to stay / the last drop held back / "not finishing" / more tender than funny.
+- L (32) MIN read as effort / the tank / "how we're doing this" / needs a tank with a MIN line; a nod.
+- M (30) six presses, six coffees / a queue of one / "number one" / a nod.
+- N (67) warning light as night light / walking to the bathroom in orange light / the bathroom / why slow is not said.
+- O (39) machine as barman / fifth cup / "cutting you off" / fits any bar joke.
+- P (59) it drank your coffee / empty pot / "It was good." / crowded subject, short.
+
+Dropped: STRONG (42, 43) is a pun that needs the button; 44, 45 the holiday could be told by any appliance;
+40, 41 sweet, no turn; 28, 29 jealous-lover routine is worn; 55, 56 beans as staff; 57 the field's own line;
+37 the wish has to be pictured twice; 52, 53 too long to follow; 13, 12 any appliance could say it.
+
+## Three rewrites of each: shorter / more exact / strongest word last
+
+- A1 You're not human before coffee, you said. I'm avoiding sudden movements.
+- A2 You said you're not human until your first coffee, so I'm dripping slowly and not looking you in the eye.
+- A3 You said you're not human before your coffee, so I'm dripping very slowly and backing towards the toaster.
+- B1 You said you'd die without coffee. I got curious.
+- B2 For six years you've said you'd die without your morning coffee. Today I got curious.
+- B3 You always say you'd die without your coffee. I'm dripping slowly because nobody has ever checked.
+- C1 You said you'd kill for a coffee. I'm giving people a head start.
+- C2 You said you'd kill for a coffee, so I'm dripping slowly until Accounts has reached the stairs.
+- C3 You walked in and said you'd kill for a coffee. I'm dripping slowly so the others can run.
+- D1 Nobody may talk to you before your coffee. Your family asked me to go slow.
+- D2 Nobody's allowed to talk to you until you've had your coffee. Your kids gave me four dollars to drip slowly.
+- D3 You told everyone not to talk to you until you've had your coffee. I'm dripping slowly by popular demand.
+- E1 I finished four minutes ago. You're still holding the cup.
+- E2 I'm not slow. Your coffee came out at 7:02. It's on the floor, because the cup's in your hand.
+- E3 I'm not slow. Your coffee's been ready for four minutes. It's in your slippers. You're still holding the cup.
+- F1 You said you'd join the meeting after your coffee. I can drip until noon.
+- F2 You told the nine o'clock you'd join right after your coffee, so I'm doing one drop a minute. You're welcome.
+- F3 You told them you'd join the meeting once you'd had your coffee. Don't thank me. Just look annoyed.
+- G1 Last Monday I was quick, and by 8:06 you had replied to all.
+- G2 Last Monday I had you awake by 8:04. At 8:06 you replied to all. Today we're taking it one drop at a time.
+- G3 I'm dripping slowly today. Last Monday I was quick, and you were wide awake when you hit Reply All.
+- H1 Last Monday I was quick. Then we learned your train has no toilet.
+- H2 I'm dripping slowly for your sake. Last Monday I was quick, and the 7:40 has no toilet.
+- H3 Last Monday I gave you a large one in thirty seconds, and you found out what the 7:40 train doesn't have.
+- I1 I'm still waiting for the beans. You gave them to the toaster.
+- I2 I can't grind yet. You put the beans in the toaster, pressed it down, and told it to hurry up.
+- I3 I'd love to start, but you poured the beans into the toaster and you're standing there with a cup under it.
+- J1 I'm stalling. It's been decaf since March, and every day you say "I needed that."
+- J2 I'm dripping slowly because I have to tell you it's been decaf since March, and you've been so much better.
+- J3 It's been decaf since March. Every morning you take a sip and say "Now I'm awake." I'm working up to it.
+- K1 Every time I finish your coffee, you leave. So I'm not finishing.
+- K2 Every morning I fill the cup and you leave. Today I stopped at three quarters to see what happens.
+- K3 I've filled four thousand cups for you, and every time it was full you left. So this one's going to be a while.
+- L1 You filled my tank to MIN. I took that as the plan for today.
+- L2 You filled me to the line marked MIN, so that's the effort we've both agreed on.
+- L3 The tank says MAX and MIN, and you stopped at MIN. I'm only matching you.
+- M1 You pressed the button six times. You're getting six.
+- M2 You pressed the button six times, so I'm grinding for six. Who else is coming?
+- M3 You pressed my button eleven times. This is the first of your eleven coffees.
+- N1 I'm not slow, I'm blocked. That orange light you use as a night light is me asking for help.
+- N2 My descaling light has been on since June. You told guests it was "cosy", so now everything takes a while.
+- N3 I'm full of limescale. The warning light has been on since June, and you use it to find the bathroom.
+- O1 This is your fifth since seven. I'm not slow. I'm cutting you off.
+- O2 That's your fifth, and it's 9:15. I'm not slow. I'm deciding whether to call your wife.
+- O3 I'm dripping slowly because this is number five and I saw what you wrote after number four.
+- P1 I can't start without a coffee either. I had yours.
+- P2 I can't do anything before my first coffee either, so I made one at 6:50. It was lovely. Yours is next.
+- P3 I need a coffee before I can make coffee. I looked into it, and the first one was yours.
