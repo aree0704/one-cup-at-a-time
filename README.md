@@ -6,14 +6,17 @@
 
 A coffee machine explains why it is slow this Monday:
 
-> You told everyone not to talk to you on Mondays until you've had your coffee. I'm dripping slowly by popular demand.
+> I can't grind yet. You put the beans in the toaster and told it good morning.
 
 ## How it was made
 
 Seventy lines from seventeen angles, cut to sixteen. Each of those was rewritten three ways, and the best
-eight were compared in pairs, in both orders, by the judge's published criteria. The last two were then changed
-a word at a time. The comparing was done by the AI agent that wrote the lines, not by outside readers. All of
-it is in `NOTES.md`.
+eight were compared in pairs, in both orders, by the judge's published criteria. That gave a shortlist of ten,
+ranked by the AI agent that wrote the lines.
+
+Then the entrant's planning assistant asked two rounds of six blind readers. They disagreed with the author:
+this line was ninth on the shortlist and came first in both rounds, and the author's favourite came ninth.
+Three close variants were tried afterwards and none was better. All of it is in `NOTES.md`.
 
 ## Run it
 

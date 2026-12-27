@@ -274,7 +274,47 @@ I'm dripping slowly today. Last Monday I was quick, and by 8:06 you had replied 
 I can't grind yet. You put the beans in the toaster and told it good morning.
 I'm full of limescale. My warning light has been on since June, and you use it to find the bathroom.
 
-## Why the first one
+## What the readers said (revision 2)
+
+The entrant's planning assistant had the shortlist read by blind readers; I only have the result.
+
+- Round one: six readers ranked my ten lines and a stand-in (a bean union on strike), each in another order. First
+  was my ninth, the beans in the toaster: mean 2.7 of 11, put first by four of six. The decaf line was level with
+  it. My first line, "by popular demand", came ninth with 8.0.
+- Round two: six new readers compared seven jokes. The toaster was first again (2.0 of 7, first with three, never
+  below fourth), then "dripping slowly out of curiosity" 3.0 and decaf 3.2. The union came sixth.
+
+Why my first line lost: "it spends most of its words restating the familiar line". I had written that very
+objection down (thirteen words with nothing funny in them) and then argued it away, and by adding "on Mondays"
+I made the slow part longer still. Its end is a dry remark; there is nothing to see.
+
+Why the toaster won: an instant picture, tied to grinding, nothing to work out, and "told it good morning" is a
+second surprise. I had put it ninth without ever playing it in the pairs, which was the real mistake.
+
+## The toaster line against three close variants
+
+- T: I can't grind yet. You put the beans in the toaster and told it good morning.
+- T1: I'm waiting for the beans. You put them in the toaster and told it good morning.
+- T2: I can't grind yet. This Monday you put the beans in the toaster and told it good morning.
+- T3: I'm not slow. You put the beans in the toaster and told it good morning.
+
+By the criteria in order: excuse for a slow Monday / funny / coffee machine's voice / tight / fresh.
+Verdict with T shown first / T shown second.
+
+- T-T1: excuse: level; "waiting" names the delay, and so does "yet". Funny: T. In T1 the beans are used up in the opening, and "them" stands where the picture should be.
+  Voice: T, "grind" is a thing only this machine does. Tight: T, by three characters. Fresh: level.
+  Verdict: T by 2 / T by 1.
+- T-T2: excuse: T2 names Monday. Funny: T; "This Monday" suggests that there is another version for other Mondays,
+  and it stands between the reader and the beans. Voice: level. Tight: T. Fresh: T.
+  "Good morning" already says when it is. Verdict: T by 1 / T2 by 1. Level, so not clearly better.
+- T-T3: excuse: T; T3 denies being slow and the reader must work out what the beans have to do with it. Funny: level.
+  Voice: T, without "grind" the kettle could say it. Tight: T3, by five characters. Fresh: T, since "I'm not slow"
+  opens many lines here. Verdict: T by 2 / T by 2.
+
+No variant is clearly better, so the line stays as it is.
+What can still cost it a game: Monday is only implied, and a strict judge may want the word.
+
+## Why my first choice was the first one (before the readers)
 
 It is an excuse, and the reason explains the slowness and nothing else. The phrase everybody has heard is told
 back to the person who says it, and only the last three words show what the others think of it. It can only
