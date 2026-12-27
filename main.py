@@ -4,7 +4,7 @@ import os
 import pathlib
 
 LINE = (
-    "You told everyone not to talk to you until you've had your coffee. "
+    "You told everyone not to talk to you on Mondays until you've had your coffee. "
     "I'm dripping slowly by popular demand."
 )
 LIMIT = 160

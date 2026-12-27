@@ -236,3 +236,46 @@ Against the stand-ins for the field:
 - D against "The beans formed a union over the weekend ...": D2 / D2. The union is the subject everybody has; the tie is a good detail but a second joke.
 - D against "I'm not slow. I'm brewing at the speed you walked in.": D2 / D1. Shorter than D, same target, but the reply is expected.
 - D against "I can't start before I've had a coffee either ...": D2 / D2. A nod, and a stock excuse by criterion 5.
+
+## The best two, one change at a time
+
+D, "You told everyone not to talk to you until you've had your coffee. I'm dripping slowly by popular demand."
+
+- "Nobody's allowed to talk to you until ...": shorter, but it was your own order that turned on you, so "You told everyone" stays. "Everyone" is also what "popular" answers.
+- "Your mug says not to talk to you until ...": one sees the mug, but a mug addresses nobody in particular, and the demand then comes from nowhere.
+- "You told the whole office ...": five letters more for a smaller crowd; at home it is wrong.
+- "I'm dripping slowly at your family's request": plainer, and it says who, but the last word is flat.
+- "..., so I'm dripping slowly by popular demand": the full stop gives the turn its own breath. Kept.
+- "not to talk to you on Mondays until ...": two words, and the line stands on Monday by itself, which is the judge's first criterion. It is also truer: people do say it about Mondays. Taken.
+
+A, "You said you're not human before your coffee, so I'm dripping slowly and making no sudden movements."
+
+- "avoiding eye contact" for "making no sudden movements": a coffee machine has no eyes, and slowness is lost.
+- without "dripping slowly": shorter, but then any appliance could say it.
+- "on Mondays" after "human": taken, for the same reason as in D.
+- "until you've had coffee" for "before your coffee": how people say it, but longer. "before coffee" is enough.
+
+Compared again, both with Monday: D-A: D1 / A1, as before. D goes first because its turn is about the reader and
+is a real motive, while in A "not human" already lets one guess at an animal.
+
+Changes to the others for the list: B says that it drips slowly and keeps its last word for the turn;
+E says "poured your coffee", since "finished" left open what was finished; G opens with the slowness.
+
+## Shortlist
+
+You told everyone not to talk to you on Mondays until you've had your coffee. I'm dripping slowly by popular demand.
+You said you're not human on Mondays before coffee, so I'm dripping slowly and making no sudden movements.
+You keep saying you'd die without coffee. I'm dripping slowly out of curiosity.
+I'm not slow. I poured your coffee four minutes ago. You're still holding the cup.
+I'm stalling. It's been decaf since March, and every morning you tell me how much you needed it.
+You told the Monday meeting you'd join right after your coffee. I can drip until noon. Just look annoyed.
+You said you'd kill for a coffee. I'm dripping slowly to give the others a head start.
+I'm dripping slowly today. Last Monday I was quick, and by 8:06 you had replied to all.
+I can't grind yet. You put the beans in the toaster and told it good morning.
+I'm full of limescale. My warning light has been on since June, and you use it to find the bathroom.
+
+## Why the first one
+
+It is an excuse, and the reason explains the slowness and nothing else. The phrase everybody has heard is told
+back to the person who says it, and only the last three words show what the others think of it. It can only
+come from the thing that makes the coffee. The crowded kind on the list is the decaf line.
